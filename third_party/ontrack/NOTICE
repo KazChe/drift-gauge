@@ -1,0 +1,21 @@
+OnTrack — vendored copy
+=======================
+
+Upstream:        https://huggingface.co/cribl-ai/ONTRACK
+Upstream commit: a5e5195d02fb1ed4d0307724e168f9d4e8ec88e5 (2026-10-14)
+License:         Apache License 2.0 (declared in the upstream model card;
+                 the upstream repository ships no LICENSE file, so the
+                 standard Apache 2.0 text is included here as LICENSE)
+Authors:         Cribl AI Research Lab (lead: Babak Barazandeh)
+Paper:           OnTrack, arXiv:2610.12375 (predecessor OTAP: arXiv:2607.17082)
+
+Vendored files, byte-identical to upstream at the commit above:
+  - ontrack.py
+  - test_ontrack.py
+
+Files added locally (not from upstream):
+  - LICENSE   (standard Apache 2.0 text)
+  - NOTICE    (this file)
+  - __init__.py (re-exports, so the vendored module is importable as `ontrack`)
+
+Local policy: do not modify ontrack.py. Treat it as a read-only dependency.

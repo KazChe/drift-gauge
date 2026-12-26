@@ -1,0 +1,39 @@
+[project]
+name = "drift-gauge"
+version = "0.0.1"
+description = "Real-time drift detection for AI agents, built from OpenTelemetry GenAI spans and the OnTrack streaming optimal-transport evaluator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Kam Chehresa" }]
+dependencies = [
+    "numpy>=1.26",
+    "opentelemetry-sdk>=1.30",
+]
+
+[project.optional-dependencies]
+# The milestone-1 example agent (scripted, zero API cost)
+examples = ["pydantic-ai-slim>=1.0"]
+# Real sentence embeddings (all-MiniLM-L6-v2). Heavy (pulls torch); the
+# built-in hashing encoder works without it for exact-repeat detection.
+minilm = ["sentence-transformers>=3.0"]
+
+[project.urls]
+Repository = "https://github.com/KazChe/drift-gauge"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# driftgauge is our code; ontrack is the vendored upstream (see
+# third_party/ontrack/NOTICE), installed as a top-level `ontrack` package.
+packages = ["src/driftgauge", "third_party/ontrack"]
+
+# Note: the vendored OnTrack suite is script-style, not pytest. Run it with
+#   uv run python third_party/ontrack/test_ontrack.py
+[tool.pytest.ini_options]
+testpaths = ["tests"]

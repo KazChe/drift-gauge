@@ -1,0 +1,159 @@
+[
+  {
+    "name": "chat function:respond:",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "8337570fa5a934e7",
+    "parent_span_id": "a5c8caa10fe86fa3",
+    "start_time_unix_nano": 1798305659577962000,
+    "end_time_unix_nano": 1798305659588682000,
+    "status_code": "UNSET",
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "pydantic_ai.active_capabilities": [
+        "instrumentation",
+        "tool_search"
+      ],
+      "gen_ai.provider.name": "function",
+      "gen_ai.system": "function",
+      "gen_ai.request.model": "function:respond:",
+      "model_request_parameters": "{\"function_tools\":[{\"name\":\"search\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null},{\"name\":\"calc\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null}],\"native_tools\":[],\"tool_visibility\":{\"search\":\"visible\",\"calc\":\"visible\"},\"revealed_tool_names\":[],\"introduced_tool_names\":[],\"deferred_capability_ids\":[],\"deferred_capabilities\":[],\"output_mode\":\"text\",\"output_object\":null,\"output_tools\":[],\"prompted_output_template\":null,\"allow_text_output\":true,\"allow_image_output\":false,\"instruction_parts\":null,\"instruction_visibility\":null,\"thinking\":null,\"cache\":null}",
+      "gen_ai.tool.definitions": "[{\"type\":\"function\",\"name\":\"search\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"}},{\"type\":\"function\",\"name\":\"calc\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"}}]",
+      "gen_ai.input.messages": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"How many people live in Paris, projected 5% growth?\"}]}]",
+      "gen_ai.output.messages": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"arguments\":{\"query\":\"Paris population\"}}]}]",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"model_request_parameters\":{\"type\":\"object\"}}}",
+      "gen_ai.usage.input_tokens": 59,
+      "gen_ai.usage.output_tokens": 6,
+      "gen_ai.response.model": "function:respond:"
+    }
+  },
+  {
+    "name": "execute_tool search",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "e38461d677277f88",
+    "parent_span_id": "a5c8caa10fe86fa3",
+    "start_time_unix_nano": 1798305659589913000,
+    "end_time_unix_nano": 1798305659590148000,
+    "status_code": "UNSET",
+    "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "search",
+      "gen_ai.tool.call.id": "pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61",
+      "gen_ai.tool.call.arguments": "{\"query\":\"Paris population\"}",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "logfire.msg": "running tool: search",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"gen_ai.tool.call.arguments\":{\"type\":\"object\"},\"gen_ai.tool.call.result\":{\"type\":\"object\"},\"gen_ai.tool.name\":{},\"gen_ai.tool.call.id\":{}}}",
+      "gen_ai.tool.call.result": "result for 'Paris population': Paris has 2.1 million residents (2023)."
+    }
+  },
+  {
+    "name": "chat function:respond:",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "2434dd984858521d",
+    "parent_span_id": "a5c8caa10fe86fa3",
+    "start_time_unix_nano": 1798305659590952000,
+    "end_time_unix_nano": 1798305659592842000,
+    "status_code": "UNSET",
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "pydantic_ai.active_capabilities": [
+        "instrumentation",
+        "tool_search"
+      ],
+      "gen_ai.provider.name": "function",
+      "gen_ai.system": "function",
+      "gen_ai.request.model": "function:respond:",
+      "model_request_parameters": "{\"function_tools\":[{\"name\":\"search\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null},{\"name\":\"calc\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null}],\"native_tools\":[],\"tool_visibility\":{\"search\":\"visible\",\"calc\":\"visible\"},\"revealed_tool_names\":[],\"introduced_tool_names\":[],\"deferred_capability_ids\":[],\"deferred_capabilities\":[],\"output_mode\":\"text\",\"output_object\":null,\"output_tools\":[],\"prompted_output_template\":null,\"allow_text_output\":true,\"allow_image_output\":false,\"instruction_parts\":null,\"instruction_visibility\":null,\"thinking\":null,\"cache\":null}",
+      "gen_ai.tool.definitions": "[{\"type\":\"function\",\"name\":\"search\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"}},{\"type\":\"function\",\"name\":\"calc\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"}}]",
+      "gen_ai.input.messages": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"How many people live in Paris, projected 5% growth?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"arguments\":{\"query\":\"Paris population\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"result\":\"result for 'Paris population': Paris has 2.1 million residents (2023).\"}]}]",
+      "gen_ai.output.messages": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_311d5468e0544e1197b2af317cde4e7b\",\"name\":\"calc\",\"arguments\":{\"expression\":\"2.1 * 1.05\"}}]}]",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"model_request_parameters\":{\"type\":\"object\"}}}",
+      "gen_ai.usage.input_tokens": 71,
+      "gen_ai.usage.output_tokens": 15,
+      "gen_ai.response.model": "function:respond:"
+    }
+  },
+  {
+    "name": "execute_tool calc",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "9bc0f487b1031581",
+    "parent_span_id": "a5c8caa10fe86fa3",
+    "start_time_unix_nano": 1798305659593496000,
+    "end_time_unix_nano": 1798305659593717000,
+    "status_code": "UNSET",
+    "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "calc",
+      "gen_ai.tool.call.id": "pyd_ai_311d5468e0544e1197b2af317cde4e7b",
+      "gen_ai.tool.call.arguments": "{\"expression\":\"2.1 * 1.05\"}",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "logfire.msg": "running tool: calc",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"gen_ai.tool.call.arguments\":{\"type\":\"object\"},\"gen_ai.tool.call.result\":{\"type\":\"object\"},\"gen_ai.tool.name\":{},\"gen_ai.tool.call.id\":{}}}",
+      "gen_ai.tool.call.result": "2.205"
+    }
+  },
+  {
+    "name": "chat function:respond:",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "9b54825273e7fcb1",
+    "parent_span_id": "a5c8caa10fe86fa3",
+    "start_time_unix_nano": 1798305659594423000,
+    "end_time_unix_nano": 1798305659595278000,
+    "status_code": "UNSET",
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "pydantic_ai.active_capabilities": [
+        "instrumentation",
+        "tool_search"
+      ],
+      "gen_ai.provider.name": "function",
+      "gen_ai.system": "function",
+      "gen_ai.request.model": "function:respond:",
+      "model_request_parameters": "{\"function_tools\":[{\"name\":\"search\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null},{\"name\":\"calc\",\"parameters_json_schema\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"},\"description\":null,\"outer_typed_dict_key\":null,\"strict\":null,\"sequential\":false,\"kind\":\"function\",\"metadata\":null,\"annotations\":null,\"timeout\":null,\"durable\":null,\"ui_visibility\":null,\"defer_loading\":false,\"unless_native\":null,\"with_native\":null,\"tool_kind\":null,\"unless_tool_kind\":null,\"return_schema\":null,\"include_return_schema\":null,\"toolset_id\":\"<agent>\",\"capability_id\":null}],\"native_tools\":[],\"tool_visibility\":{\"search\":\"visible\",\"calc\":\"visible\"},\"revealed_tool_names\":[],\"introduced_tool_names\":[],\"deferred_capability_ids\":[],\"deferred_capabilities\":[],\"output_mode\":\"text\",\"output_object\":null,\"output_tools\":[],\"prompted_output_template\":null,\"allow_text_output\":true,\"allow_image_output\":false,\"instruction_parts\":null,\"instruction_visibility\":null,\"thinking\":null,\"cache\":null}",
+      "gen_ai.tool.definitions": "[{\"type\":\"function\",\"name\":\"search\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"query\":{\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"}},{\"type\":\"function\",\"name\":\"calc\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"],\"type\":\"object\"}}]",
+      "gen_ai.input.messages": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"How many people live in Paris, projected 5% growth?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"arguments\":{\"query\":\"Paris population\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"result\":\"result for 'Paris population': Paris has 2.1 million residents (2023).\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_311d5468e0544e1197b2af317cde4e7b\",\"name\":\"calc\",\"arguments\":{\"expression\":\"2.1 * 1.05\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"pyd_ai_311d5468e0544e1197b2af317cde4e7b\",\"name\":\"calc\",\"result\":\"2.205\"}]}]",
+      "gen_ai.output.messages": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"About 2.2 million people live in Paris.\"}]}]",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"model_request_parameters\":{\"type\":\"object\"}}}",
+      "gen_ai.usage.input_tokens": 73,
+      "gen_ai.usage.output_tokens": 24,
+      "gen_ai.response.model": "function:respond:"
+    }
+  },
+  {
+    "name": "invoke_agent agent",
+    "trace_id": "60c394c33885f2e3ac26daf5b990479a",
+    "span_id": "a5c8caa10fe86fa3",
+    "parent_span_id": null,
+    "start_time_unix_nano": 1798305659576548000,
+    "end_time_unix_nano": 1798305659596108000,
+    "status_code": "UNSET",
+    "attributes": {
+      "model_name": "function:respond:",
+      "agent_name": "agent",
+      "gen_ai.agent.name": "agent",
+      "gen_ai.agent.call.id": "01a2b35e-bab1-7698-8b99-7c5bcb067993",
+      "gen_ai.conversation.id": "01a2b35e-bab1-7698-8b99-7c5c45966e50",
+      "gen_ai.operation.name": "invoke_agent",
+      "logfire.msg": "agent run",
+      "final_result": "About 2.2 million people live in Paris.",
+      "gen_ai.aggregated_usage.input_tokens": 203,
+      "gen_ai.aggregated_usage.output_tokens": 45,
+      "pydantic_ai.all_messages": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"How many people live in Paris, projected 5% growth?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"arguments\":{\"query\":\"Paris population\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"pyd_ai_fbd34c7d35814e5faa5e6c3e8efb1b61\",\"name\":\"search\",\"result\":\"result for 'Paris population': Paris has 2.1 million residents (2023).\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"pyd_ai_311d5468e0544e1197b2af317cde4e7b\",\"name\":\"calc\",\"arguments\":{\"expression\":\"2.1 * 1.05\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"pyd_ai_311d5468e0544e1197b2af317cde4e7b\",\"name\":\"calc\",\"result\":\"2.205\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"About 2.2 million people live in Paris.\"}]}]",
+      "pydantic_ai.capabilities": "{\"pydantic_ai.capabilities.Instrumentation\":[{\"id\":\"instrumentation\",\"defer_loading\":false,\"active\":true}],\"pydantic_ai.capabilities.ToolSearch\":[{\"id\":\"tool_search\",\"defer_loading\":false,\"active\":true}]}",
+      "pydantic_ai.toolsets": "{}",
+      "logfire.json_schema": "{\"type\":\"object\",\"properties\":{\"pydantic_ai.all_messages\":{\"type\":\"array\"},\"pydantic_ai.capabilities\":{\"type\":\"object\"},\"pydantic_ai.toolsets\":{\"type\":\"object\"},\"final_result\":{\"type\":\"object\"}}}"
+    }
+  }
+]
